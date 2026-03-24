@@ -689,6 +689,7 @@ Want to request an agent instead? Use the [Agent Request](https://github.com/mer
 
 - [🦞 CrewClaw](https://crewclaw.com) - Deploy AI agents with zero config. No Docker, no terminal.
 - [OpenClaw](https://github.com/openclaw) - Official OpenClaw repository
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI. Gives Python code direct access to Claude Code native capabilities via stream-json with explicit session lifecycle and process-level control.
 - [Anthropic MCP](https://github.com/anthropics/mcp) - Model Context Protocol
 
 ---
